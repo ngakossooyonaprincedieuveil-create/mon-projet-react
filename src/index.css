@@ -1,0 +1,533 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@600;800;900&display=swap');
+
+:root {
+  --ink: #17112f;
+  --paper: #fff8e7;
+  --yellow: #ffe14a;
+  --red: #ff4b57;
+  --cyan: #31d9d0;
+  --blue: #4a62ff;
+  --green: #80d45b;
+  color: var(--ink);
+  font-family: "Nunito", system-ui, sans-serif;
+  background: var(--paper);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(circle, rgba(23, 17, 47, 0.13) 1.5px, transparent 1.7px),
+    linear-gradient(135deg, rgba(255, 225, 74, 0.16), transparent 45%);
+  background-size: 14px 14px, 100% 100%;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, .comic-title {
+  font-family: "Bangers", Impact, sans-serif;
+  letter-spacing: 0.04em;
+}
+
+.container {
+  width: min(1120px, calc(100% - 32px));
+  margin-inline: auto;
+}
+
+.site-layout {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+.site-content {
+  flex: 1;
+}
+
+.site-footer {
+  margin-top: auto;
+  border-top: 4px solid var(--ink);
+  padding-block: 1.25rem;
+  background: var(--ink);
+  color: white;
+  font-weight: 800;
+}
+
+.site-footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.site-navbar {
+  position: relative;
+  z-index: 5;
+  width: 100%;
+  border-bottom: 4px solid var(--ink);
+  background: white;
+  box-shadow: 0 4px 0 rgba(23, 17, 47, 0.12);
+}
+
+.site-navbar-inner {
+  display: flex;
+  min-height: 84px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding-block: 0.75rem;
+}
+
+.site-brand {
+  display: inline-flex;
+  flex: 0 1 auto;
+  align-items: center;
+  min-width: 0;
+}
+
+.site-brand-logo {
+  display: block;
+  width: clamp(150px, 20vw, 220px);
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.site-nav-links {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.45rem;
+}
+
+.site-nav-link {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  padding: 0.55rem 0.9rem;
+  color: var(--ink);
+  font-weight: 900;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background-color 140ms ease, transform 140ms ease;
+}
+
+.site-nav-link:hover {
+  background: rgba(49, 217, 208, 0.25);
+  transform: translateY(-2px);
+}
+
+.site-nav-link.active {
+  border-color: var(--ink);
+  background: var(--yellow);
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+.my-5 {
+  margin-block: 3rem;
+}
+
+.my-4 {
+  margin-block: 2rem;
+}
+
+.mb-3 {
+  margin-bottom: 1.25rem;
+}
+
+.mb-4 {
+  margin-bottom: 1.5rem;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.col-12 {
+  width: 100%;
+}
+
+.col-md-8 {
+  width: 100%;
+}
+
+.justify-content-center {
+  justify-content: center;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-secondary {
+  color: #62577a;
+}
+
+.barre-recherche {
+  display: grid;
+  max-width: 620px;
+  gap: 0.5rem;
+  margin-block: 1.5rem;
+  font-weight: 900;
+}
+
+.barre-recherche input,
+.barre-recherche textarea {
+  width: 100%;
+  min-height: 48px;
+  border: 3px solid var(--ink);
+  border-radius: 0.5rem;
+  padding: 0.65rem 0.85rem;
+  background: white;
+  color: var(--ink);
+  font: inherit;
+}
+
+.barre-recherche textarea {
+  resize: vertical;
+}
+
+.barre-recherche input:focus-visible,
+.barre-recherche textarea:focus-visible {
+  outline: 3px solid var(--cyan);
+  outline-offset: 3px;
+}
+
+.border-bottom {
+  border-bottom: 4px solid var(--ink);
+}
+
+.pb-2 {
+  padding-bottom: 0.5rem;
+}
+
+.h4 {
+  font-size: 2rem;
+}
+
+.h5 {
+  font-size: 1.65rem;
+  margin: 0 0 0.5rem;
+}
+
+.lead {
+  font-size: 1.15rem;
+  font-weight: 800;
+}
+
+.display-4 {
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(3.5rem, 10vw, 7.5rem);
+  line-height: 0.82;
+  text-transform: uppercase;
+  -webkit-text-stroke: 2px var(--ink);
+  paint-order: stroke fill;
+  text-shadow:
+    5px 5px 0 var(--yellow),
+    9px 9px 0 var(--red),
+    13px 13px 0 var(--ink);
+  transform: rotate(-1deg);
+}
+
+.brand-logo {
+  display: block;
+  width: clamp(240px, 68vw, 700px);
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 2rem;
+  border: 5px solid var(--ink);
+  border-radius: 8px;
+  background: white;
+  box-shadow: 10px 10px 0 var(--ink);
+  transform: rotate(-1deg);
+}
+
+.row:has(.display-4) {
+  position: relative;
+  padding: 3.5rem 1.5rem 4.5rem;
+  margin-bottom: 2.5rem;
+  border: 5px solid var(--ink);
+  background:
+    linear-gradient(125deg, transparent 68%, rgba(255,255,255,0.8) 69%, transparent 71%),
+    var(--cyan);
+  box-shadow: 14px 14px 0 var(--ink);
+  clip-path: polygon(1% 7%, 96% 0, 100% 88%, 7% 100%, 0 45%);
+}
+
+.row:has(.display-4)::before,
+.row:has(.display-4)::after {
+  position: absolute;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 92px;
+  height: 92px;
+  border: 5px solid var(--ink);
+  border-radius: 50%;
+  background: var(--yellow);
+  box-shadow: 5px 5px 0 var(--ink);
+  font-family: "Bangers", Impact, sans-serif;
+  font-size: 1.35rem;
+  transform: rotate(8deg);
+  content: "WOW!";
+}
+
+.row:has(.display-4)::before {
+  right: 2%;
+  top: -30px;
+}
+
+.row:has(.display-4)::after {
+  left: 2%;
+  bottom: -35px;
+  background: var(--red);
+  color: white;
+  content: "ZAP!";
+  transform: rotate(-12deg);
+}
+
+.card {
+  position: relative;
+  width: 100%;
+  border: 4px solid var(--ink);
+  background: white;
+  box-shadow: 9px 9px 0 var(--ink);
+  transition: transform 160ms ease, box-shadow 160ms ease;
+  overflow: hidden;
+}
+
+.favorites-counter {
+  display: flex;
+  width: fit-content;
+  min-width: 230px;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 0 auto 2.5rem;
+  padding: 0.8rem 1.2rem;
+  background: var(--yellow);
+  font-weight: 900;
+  transform: rotate(1deg);
+}
+
+.favorites-counter.card::before {
+  content: none;
+}
+
+.favorites-counter-label {
+  font-family: "Bangers", Impact, sans-serif;
+  font-size: 1.35rem;
+  letter-spacing: 0.04em;
+}
+
+.favorites-counter-number {
+  display: grid;
+  width: 2.7rem;
+  height: 2.7rem;
+  place-items: center;
+  border: 3px solid var(--ink);
+  border-radius: 50%;
+  background: var(--red);
+  color: white;
+  font-size: 1.25rem;
+}
+
+.card::before {
+  position: absolute;
+  inset: 0 70% 0 0;
+  background:
+    radial-gradient(circle, var(--ink) 2px, transparent 2.5px) 0 0 / 11px 11px,
+    var(--yellow);
+  opacity: 0.95;
+  content: "";
+  clip-path: polygon(0 0, 88% 0, 68% 100%, 0 100%);
+}
+
+.card:nth-of-type(2n) {
+  transform: rotate(0.3deg);
+}
+
+.card:nth-of-type(2n)::before {
+  background:
+    radial-gradient(circle, white 2px, transparent 2.5px) 0 0 / 11px 11px,
+    var(--red);
+}
+
+.card:hover {
+  transform: translate(-4px, -4px) rotate(-0.3deg);
+  box-shadow: 13px 13px 0 var(--ink);
+}
+
+.grille {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 1.25rem;
+  padding: 0.75rem 0.75rem 1.25rem;
+}
+
+.grille .card {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+  min-height: 320px;
+  margin-bottom: 0;
+}
+
+.grille .card::before {
+  inset: 0 0 82% 0;
+  clip-path: polygon(0 0, 100% 0, 96% 72%, 4% 100%);
+}
+
+.grille .card-body {
+  display: flex;
+  flex: 1;
+  min-height: unset;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 1.5rem;
+}
+
+.comment-list {
+  display: grid;
+  gap: 1rem;
+  margin: 1.5rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.comment-card {
+  border: 3px solid var(--ink);
+  border-left: 10px solid var(--cyan);
+  border-radius: 0.5rem;
+  padding: 1rem 1.25rem;
+  background: white;
+  box-shadow: 5px 5px 0 var(--ink);
+}
+
+.comment-card h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.25rem;
+}
+
+.comment-card p {
+  margin: 0;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.card-body {
+  position: relative;
+  z-index: 1;
+  min-height: 180px;
+  padding: 1.5rem 1.5rem 1.5rem 32%;
+}
+
+.card-body p {
+  max-width: 720px;
+  line-height: 1.65;
+  font-weight: 800;
+}
+
+.btn {
+  display: inline-block;
+  border: 3px solid var(--ink);
+  border-radius: 999px;
+  padding: 0.65rem 1.1rem;
+  color: var(--ink);
+  background: var(--yellow);
+  box-shadow: 4px 4px 0 var(--ink);
+  font-family: "Nunito", system-ui, sans-serif;
+  font-weight: 900;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 100ms ease, box-shadow 100ms ease;
+}
+
+.btn:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+.btn-danger {
+  color: white;
+  background: var(--red);
+}
+
+.btn-outline-danger {
+  background: white;
+}
+
+.discret {
+  margin: 2rem auto;
+  max-width: 620px;
+  text-align: center;
+  font-weight: 900;
+}
+
+@media (max-width: 700px) {
+  .site-footer-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .site-navbar-inner {
+    min-height: 0;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.5rem;
+    padding-block: 0.65rem;
+  }
+
+  .site-brand-logo {
+    width: clamp(150px, 45vw, 190px);
+  }
+
+  .site-nav-links {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.2rem;
+  }
+
+  .site-nav-link {
+    min-height: 40px;
+    padding: 0.45rem 0.65rem;
+    font-size: 0.92rem;
+  }
+
+  .display-4 {
+    font-size: clamp(3rem, 16vw, 5rem);
+  }
+
+  .row:has(.display-4) {
+    padding-inline: 0.75rem;
+  }
+
+  .row:has(.display-4)::before,
+  .row:has(.display-4)::after {
+    width: 68px;
+    height: 68px;
+    font-size: 1rem;
+  }
+
+  .card::before {
+    inset: 0 82% 0 0;
+  }
+
+  .card-body {
+    padding: 1.25rem 1.25rem 1.25rem 24%;
+  }
+}

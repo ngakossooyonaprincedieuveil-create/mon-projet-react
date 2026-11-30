@@ -1,16 +1,39 @@
-# React + Vite
+# Teranga Blog
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Teranga Blog est une application de blog réalisée avec React et Vite. Elle permet de parcourir les articles et les auteurs, d'afficher les détails d'un article avec ses commentaires, de rechercher des articles et de gérer une liste de favoris.
 
-Currently, two official plugins are available:
+Les articles et les auteurs sont chargés depuis l'API JSONPlaceholder. Les favoris et les commentaires ajoutés depuis l'interface restent en mémoire pendant la session.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Lancer le projet
 
-## React Compiler
+Prérequis : Node.js et npm.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the Oxlint configuration
+Pour créer et prévisualiser une version de production :
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```bash
+npm run build
+npm run preview
+```
+
+`npm run lint` lance Oxlint.
+
+## Parcours disponibles
+
+- `/` : accueil et derniers articles
+- `/articles` : liste et recherche des articles
+- `/articles/:id` : détails et commentaires
+- `/auteurs` et `/auteurs/:id` : auteurs et leurs articles
+- `/favoris` : articles enregistrés
+
+Le fichier `vercel.json` configure le réacheminement des routes de l'application vers `index.html`, afin que les URL imbriquées fonctionnent aussi après un rechargement.
+
+## Trois apprentissages
+
+1. Les props permettent de transmettre un objet article à des composants réutilisables comme `ArticleCard` et `ListeArticles`.
+2. `useState` permet de gérer les états de l'interface, notamment la recherche et les favoris, sans modifier directement les tableaux.
+3. `useEffect` permet de charger des données distantes, de présenter les états de chargement et d'erreur, et d'annuler une requête devenue inutile.
