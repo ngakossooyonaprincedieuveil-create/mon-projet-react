@@ -1,36 +1,7 @@
-# Journal de progression — Teranga Blog
+# Journal d'utilisation de l'IA
 
-Ce journal décrit l'état actuel du projet et les apprentissages appliqués.
+Usages réels de l'IA, hors CSS. Cette entrée consigne l'échange du 30/11/2026 ; ajouter d'autres entrées uniquement pour des usages qui ont réellement eu lieu.
 
-## Étape 1 — JSX, props et composition
-
-- Une carte reçoit un seul objet `article`.
-- Les listes réutilisent `ArticleCard` via `ListeArticles`.
-
-## Étape 2 — État local avec `useState`
-
-- La recherche est contrôlée par l'état React.
-- Les favoris sont partagés dans le layout et mis à jour sans mutation directe.
-
-## Étape 3 — Listes, clés et formulaires
-
-- Les listes d'articles et de favoris utilisent l'identifiant de l'article comme clé.
-- Les formulaires contrôlés valident leurs champs avant d'ajouter un commentaire.
-
-## Étape 4 — Effets et données distantes
-
-- Les derniers articles et les listes chargent les données depuis JSONPlaceholder.
-- Les requêtes vérifient les erreurs HTTP, affichent les états de chargement/erreur et sont annulées au démontage.
-
-## Étape 5 — Navigation avec React Router
-
-- Les pages utilisent les routes et les paramètres d'URL pour afficher les articles et les auteurs.
-- La réécriture Vercel est configurée pour permettre le rechargement des routes imbriquées.
-
-## Étape 6 — Vérification et livrables
-
-- Le marqueur TODO de la page Articles a été retiré.
-- Le README présente le projet, son lancement et trois apprentissages.
-- Le dépôt comporte encore deux commits historiques. Ils n'ont pas été réécrits ou reconstruits artificiellement pour simuler un commit par étape.
-- Le site est déployé sur Vercel : https://mon-projet-react-green.vercel.app/.
-- La page d'accueil et le rechargement direct de `/articles/3` ont été vérifiés en production.
+| Date | Question posée | Ce que tu as retenu | Ce que tu as écrit toi-même |
+|---|---|---|---|
+| 30/11/2026 | Comment régler les points restants : mettre le journal au format demandé, faire un commit honnête pour le travail restant, vérifier l'archive et tester le site en ligne ? | Le journal doit décrire les usages réels de l'IA ; l'historique existant ne doit pas être falsifié. Les routes, le logo et les favoris doivent être vérifiés concrètement en production. | J'ai formulé la demande, précisé les critères et partagé les constats à corriger. L'assistant a effectué les vérifications et rédigé cette entrée avec mon aide. |
