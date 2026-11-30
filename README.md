@@ -4,6 +4,10 @@ Teranga Blog est une application de blog réalisée avec React et Vite. Elle per
 
 Les articles et les auteurs sont chargés depuis l'API JSONPlaceholder. Les favoris et les commentaires ajoutés depuis l'interface restent en mémoire pendant la session.
 
+## Site en ligne
+
+Le site est déployé sur Vercel : [https://mon-projet-react-green.vercel.app/](https://mon-projet-react-green.vercel.app/).
+
 ## Lancer le projet
 
 Prérequis : Node.js et npm.

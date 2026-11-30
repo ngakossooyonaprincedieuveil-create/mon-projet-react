@@ -32,4 +32,5 @@ Ce journal décrit l'état actuel du projet et les apprentissages appliqués.
 - Le marqueur TODO de la page Articles a été retiré.
 - Le README présente le projet, son lancement et trois apprentissages.
 - Le dépôt comporte encore deux commits historiques. Ils n'ont pas été réécrits ou reconstruits artificiellement pour simuler un commit par étape.
-- La configuration de déploiement est prête, mais aucun lien public n'est renseigné dans ce journal : une publication sur le compte d'hébergement du propriétaire reste nécessaire.
+- Le site est déployé sur Vercel : https://mon-projet-react-green.vercel.app/.
+- La page d'accueil et le rechargement direct de `/articles/3` ont été vérifiés en production.
